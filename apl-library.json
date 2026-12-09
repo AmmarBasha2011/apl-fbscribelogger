@@ -1,20 +1,20 @@
 {
-  "name": "fbscribelogger",
-  "package": "fbscribelogger",
-  "version": "1.0.0",
-  "title": "مكتبة fbscribelogger — مكتبة fbscribelogger للغة APL للغة APL",
-  "description": "مكتبة fbscribelogger للغة APL. كلمات عربية للغة APL تلف حزمة fbscribelogger.",
-  "entry": "fbscribelogger_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "fbscribelogger"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "fbscribelogger"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-fbscribelogger"
+ "name": "fbscribelogger",
+ "package": "fbscribelogger",
+ "version": "1.0.0",
+ "title": "مكتبة fbscribelogger للغة APL",
+ "description": "مكتبة fbscribelogger للغة APL. كلمات عربية للغة APL تلف حزمة fbscribelogger.",
+ "entry": "fbscribelogger_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "fbscribelogger"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "fbscribelogger"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-fbscribelogger"
 }
